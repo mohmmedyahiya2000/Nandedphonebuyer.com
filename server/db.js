@@ -57,10 +57,10 @@ function createInitialDb() {
       {
         id: 'ADMIN-NPB-01',
         role: 'admin',
-        name: 'Umar (Nanded Admin)',
-        phone: '9999900000',
-        email: 'admin@nandedphonebuyer.in',
-        passwordHash: hashPassword('admin123'),
+        name: String(process.env.ADMIN_NAME || 'Umar (Nanded Admin)').trim(),
+        phone: String(process.env.ADMIN_PHONE || '9999900000').replace(/\D/g, '').slice(-10) || '9999900000',
+        email: String(process.env.ADMIN_EMAIL || 'admin@nandedphonebuyer.in').trim(),
+        passwordHash: hashPassword(process.env.ADMIN_PASSWORD || 'admin123'),
         locality: 'Vazirabad',
         pincode: '431601',
         createdAt: hoursAgo(240),
@@ -331,6 +331,39 @@ async function persistToTurso(data) {
   await tursoClient.batch(stmts, 'write');
 }
 
+function syncEnvAdmin(data) {
+  const envEmail = String(process.env.ADMIN_EMAIL || '').trim();
+  const envPhone = String(process.env.ADMIN_PHONE || '').replace(/\D/g, '').slice(-10);
+  const envPass = String(process.env.ADMIN_PASSWORD || '').trim();
+  const envName = String(process.env.ADMIN_NAME || '').trim();
+  if (!envEmail && !envPhone && !envPass && !envName) return false;
+
+  const admin = data.users.find((u) => u.id === 'ADMIN-NPB-01' || u.role === 'admin');
+  if (!admin) return false;
+
+  let changed = false;
+  if (envName && admin.name !== envName) {
+    admin.name = envName;
+    changed = true;
+  }
+  if (envEmail && admin.email !== envEmail) {
+    admin.email = envEmail;
+    changed = true;
+  }
+  if (envPhone && admin.phone !== envPhone) {
+    admin.phone = envPhone;
+    changed = true;
+  }
+  if (envPass) {
+    const newHash = hashPassword(envPass);
+    if (admin.passwordHash !== newHash) {
+      admin.passwordHash = newHash;
+      changed = true;
+    }
+  }
+  return changed;
+}
+
 export async function initDb() {
   const tursoUrl = String(process.env.TURSO_DATABASE_URL || '').trim();
   if (tursoUrl) {
@@ -359,7 +392,11 @@ export async function initDb() {
       const mergedCfg = { ...DEFAULT_OTP_CONFIG, ...(loaded.otpConfig || {}) };
       if (mergedCfg.mode === 'demo') mergedCfg.mode = 'fast2sms';
       loaded.otpConfig = mergedCfg;
+      const adminChanged = syncEnvAdmin(loaded);
       dbCache = loaded;
+      if (adminChanged) {
+        await persistToTurso(dbCache);
+      }
       return dbCache;
     }
     dbCache = createInitialDb();
@@ -367,7 +404,11 @@ export async function initDb() {
     return dbCache;
   }
 
-  return loadDb();
+  const local = loadDb();
+  if (syncEnvAdmin(local)) {
+    saveDb(local);
+  }
+  return local;
 }
 
 export function loadDb() {

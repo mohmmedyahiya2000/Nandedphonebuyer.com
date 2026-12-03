@@ -9,6 +9,14 @@ services:
       - key: NODE_ENV
         value: production
       - key: TURSO_DATABASE_URL
-        sync: false
+        value: libsql://nanded-phone-buyer-mohammedyahiya.aws-ap-south-1.turso.io
       - key: TURSO_AUTH_TOKEN
+        sync: false
+      - key: ADMIN_NAME
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PHONE
+        sync: false
+      - key: ADMIN_PASSWORD
         sync: false
