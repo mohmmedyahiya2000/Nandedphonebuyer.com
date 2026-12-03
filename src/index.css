@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+.cashify-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #134e4a 55%, #115e59 100%);
+}
+
+.teal-pill-gradient {
+  background: linear-gradient(135deg, #42c8b7 0%, #2aa898 100%);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

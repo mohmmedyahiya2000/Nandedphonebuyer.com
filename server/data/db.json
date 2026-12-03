@@ -1,0 +1,2871 @@
+{
+  "counters": {
+    "customerSeq": 1003,
+    "orderSeq": 1004,
+    "quoteSeq": 201
+  },
+  "otpConfig": {
+    "mode": "fast2sms",
+    "otpLength": 6,
+    "expiryMinutes": 10,
+    "resendCooldownSeconds": 30,
+    "requireOtpOnSignup": true,
+    "fast2smsApiKey": "",
+    "fast2smsRoute": "q",
+    "fast2smsSenderId": "",
+    "fast2smsDltTemplateId": "",
+    "msg91AuthKey": "",
+    "msg91TemplateId": "",
+    "twilioSid": "",
+    "twilioToken": "",
+    "twilioFrom": "",
+    "smtpHost": "smtp.gmail.com",
+    "smtpPort": 587,
+    "smtpUser": "",
+    "smtpPass": "",
+    "smtpFromName": "Nanded Phone Buyer",
+    "webhookUrl": "",
+    "smsTemplate": "Your Nanded Phone Buyer OTP is {{otp}}. Valid for {{minutes}} mins. Do not share with anyone."
+  },
+  "brands": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "slug": "apple",
+      "color": "#111827",
+      "accent": "#374151",
+      "tagline": "iPhones & Pro Series",
+      "popular": true
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung",
+      "slug": "samsung",
+      "color": "#1428A0",
+      "accent": "#2563EB",
+      "tagline": "Galaxy S, Z & A Series",
+      "popular": true
+    },
+    {
+      "id": "oneplus",
+      "name": "OnePlus",
+      "slug": "oneplus",
+      "color": "#EB0028",
+      "accent": "#DC2626",
+      "tagline": "Number & Nord Series",
+      "popular": true
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi / Redmi",
+      "slug": "xiaomi",
+      "color": "#FF6900",
+      "accent": "#EA580C",
+      "tagline": "Xiaomi & Redmi Note",
+      "popular": true
+    },
+    {
+      "id": "vivo",
+      "name": "Vivo",
+      "slug": "vivo",
+      "color": "#415FFF",
+      "accent": "#4F46E5",
+      "tagline": "X, V & T Series",
+      "popular": true
+    },
+    {
+      "id": "iqoo",
+      "name": "iQOO",
+      "slug": "iqoo",
+      "color": "#F59E0B",
+      "accent": "#D97706",
+      "tagline": "Neo, Z & Flagships",
+      "popular": true
+    },
+    {
+      "id": "oppo",
+      "name": "OPPO",
+      "slug": "oppo",
+      "color": "#16A34A",
+      "accent": "#15803D",
+      "tagline": "Reno, F & Find Series",
+      "popular": true
+    },
+    {
+      "id": "realme",
+      "name": "Realme",
+      "slug": "realme",
+      "color": "#EAB308",
+      "accent": "#CA8A04",
+      "tagline": "GT, Number & Narzo",
+      "popular": true
+    },
+    {
+      "id": "poco",
+      "name": "POCO",
+      "slug": "poco",
+      "color": "#CA8A04",
+      "accent": "#1F2937",
+      "tagline": "F, X & M Series",
+      "popular": true
+    },
+    {
+      "id": "google",
+      "name": "Google Pixel",
+      "slug": "google",
+      "color": "#2563EB",
+      "accent": "#10B981",
+      "tagline": "Pixel Pro & a-Series",
+      "popular": true
+    },
+    {
+      "id": "motorola",
+      "name": "Motorola",
+      "slug": "motorola",
+      "color": "#0F172A",
+      "accent": "#3B82F6",
+      "tagline": "Edge, Razr & Moto G",
+      "popular": false
+    },
+    {
+      "id": "nothing",
+      "name": "Nothing",
+      "slug": "nothing",
+      "color": "#18181B",
+      "accent": "#EF4444",
+      "tagline": "Phone (2), (2a) & CMF",
+      "popular": false
+    },
+    {
+      "id": "honor",
+      "name": "Honor / Tecno / Infinix",
+      "slug": "honor",
+      "color": "#0284C7",
+      "accent": "#0EA5E9",
+      "tagline": "Honor, Camon & GT",
+      "popular": false
+    }
+  ],
+  "models": [
+    {
+      "id": "iphone-16-pro-max",
+      "brandId": "apple",
+      "name": "Apple iPhone 16 Pro Max",
+      "series": "iPhone 16 Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "256 GB",
+          "basePrice": 96000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 105000
+        },
+        {
+          "label": "1 TB",
+          "basePrice": 114000
+        }
+      ]
+    },
+    {
+      "id": "iphone-16-pro",
+      "brandId": "apple",
+      "name": "Apple iPhone 16 Pro",
+      "series": "iPhone 16 Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 81000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 88000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 96000
+        }
+      ]
+    },
+    {
+      "id": "iphone-16-plus",
+      "brandId": "apple",
+      "name": "Apple iPhone 16 Plus",
+      "series": "iPhone 16 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 61000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 67000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 74000
+        }
+      ]
+    },
+    {
+      "id": "iphone-16",
+      "brandId": "apple",
+      "name": "Apple iPhone 16",
+      "series": "iPhone 16 Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 55000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 61000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 68000
+        }
+      ]
+    },
+    {
+      "id": "iphone-15-pro-max",
+      "brandId": "apple",
+      "name": "Apple iPhone 15 Pro Max",
+      "series": "iPhone 15 Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "256 GB",
+          "basePrice": 79000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 86000
+        },
+        {
+          "label": "1 TB",
+          "basePrice": 94000
+        }
+      ]
+    },
+    {
+      "id": "iphone-15-pro",
+      "brandId": "apple",
+      "name": "Apple iPhone 15 Pro",
+      "series": "iPhone 15 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 67000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 73000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 80000
+        }
+      ]
+    },
+    {
+      "id": "iphone-15-plus",
+      "brandId": "apple",
+      "name": "Apple iPhone 15 Plus",
+      "series": "iPhone 15 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 47000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 52000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 58000
+        }
+      ]
+    },
+    {
+      "id": "iphone-15",
+      "brandId": "apple",
+      "name": "Apple iPhone 15",
+      "series": "iPhone 15 Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 43000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 48000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 54000
+        }
+      ]
+    },
+    {
+      "id": "iphone-14-pro-max",
+      "brandId": "apple",
+      "name": "Apple iPhone 14 Pro Max",
+      "series": "iPhone 14 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 54000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 59000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 64000
+        }
+      ]
+    },
+    {
+      "id": "iphone-14-pro",
+      "brandId": "apple",
+      "name": "Apple iPhone 14 Pro",
+      "series": "iPhone 14 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 48000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 53000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 58000
+        }
+      ]
+    },
+    {
+      "id": "iphone-14-plus",
+      "brandId": "apple",
+      "name": "Apple iPhone 14 Plus",
+      "series": "iPhone 14 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 34000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 38000
+        }
+      ]
+    },
+    {
+      "id": "iphone-14",
+      "brandId": "apple",
+      "name": "Apple iPhone 14",
+      "series": "iPhone 14 Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 32000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 36000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 40000
+        }
+      ]
+    },
+    {
+      "id": "iphone-13-pro-max",
+      "brandId": "apple",
+      "name": "Apple iPhone 13 Pro Max",
+      "series": "iPhone 13 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 40000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 44000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 48000
+        }
+      ]
+    },
+    {
+      "id": "iphone-13-pro",
+      "brandId": "apple",
+      "name": "Apple iPhone 13 Pro",
+      "series": "iPhone 13 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 36000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 40000
+        }
+      ]
+    },
+    {
+      "id": "iphone-13",
+      "brandId": "apple",
+      "name": "Apple iPhone 13",
+      "series": "iPhone 13 Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 26500
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 30000
+        },
+        {
+          "label": "512 GB",
+          "basePrice": 33000
+        }
+      ]
+    },
+    {
+      "id": "iphone-13-mini",
+      "brandId": "apple",
+      "name": "Apple iPhone 13 Mini",
+      "series": "iPhone 13 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 22000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 25000
+        }
+      ]
+    },
+    {
+      "id": "iphone-12-pro-max",
+      "brandId": "apple",
+      "name": "Apple iPhone 12 Pro Max",
+      "series": "iPhone 12 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "128 GB",
+          "basePrice": 28000
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 31000
+        }
+      ]
+    },
+    {
+      "id": "iphone-12",
+      "brandId": "apple",
+      "name": "Apple iPhone 12",
+      "series": "iPhone 12 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "64 GB",
+          "basePrice": 18000
+        },
+        {
+          "label": "128 GB",
+          "basePrice": 20500
+        },
+        {
+          "label": "256 GB",
+          "basePrice": 23000
+        }
+      ]
+    },
+    {
+      "id": "iphone-11",
+      "brandId": "apple",
+      "name": "Apple iPhone 11",
+      "series": "iPhone 11 Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "64 GB",
+          "basePrice": 13500
+        },
+        {
+          "label": "128 GB",
+          "basePrice": 15500
+        }
+      ]
+    },
+    {
+      "id": "iphone-se-3",
+      "brandId": "apple",
+      "name": "Apple iPhone SE (3rd Gen)",
+      "series": "iPhone SE",
+      "popular": false,
+      "variants": [
+        {
+          "label": "64 GB",
+          "basePrice": 15000
+        },
+        {
+          "label": "128 GB",
+          "basePrice": 17500
+        }
+      ]
+    },
+    {
+      "id": "iphone-xr",
+      "brandId": "apple",
+      "name": "Apple iPhone XR",
+      "series": "Classic",
+      "popular": false,
+      "variants": [
+        {
+          "label": "64 GB",
+          "basePrice": 10500
+        },
+        {
+          "label": "128 GB",
+          "basePrice": 12500
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s24-ultra",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy S24 Ultra",
+      "series": "Galaxy S Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 68000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 75000
+        },
+        {
+          "label": "12 GB / 1 TB",
+          "basePrice": 83000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s24-plus",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy S24+",
+      "series": "Galaxy S Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 51000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 56000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s24",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy S24",
+      "series": "Galaxy S Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 40000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 44000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s23-ultra",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy S23 Ultra",
+      "series": "Galaxy S Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 51000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 56000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s23",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy S23 5G",
+      "series": "Galaxy S Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 29000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 32500
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s23-fe",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy S23 FE",
+      "series": "Galaxy S Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 21500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 24000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s22-ultra",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy S22 Ultra",
+      "series": "Galaxy S Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 35000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 39000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-fold6",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy Z Fold6",
+      "series": "Galaxy Z Fold",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 84000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 92000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-flip6",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy Z Flip6",
+      "series": "Galaxy Z Flip",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 52000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 57000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-fold5",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy Z Fold5",
+      "series": "Galaxy Z Fold",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 61000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 66000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-flip5",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy Z Flip5",
+      "series": "Galaxy Z Flip",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 35000
+        },
+        {
+          "label": "8 GB / 512 GB",
+          "basePrice": 39000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a55",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy A55 5G",
+      "series": "Galaxy A Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 21000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 23500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 25500
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a54",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy A54 5G",
+      "series": "Galaxy A Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 16000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 18000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a35",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy A35 5G",
+      "series": "Galaxy A Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 16500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 18500
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a34",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy A34 5G",
+      "series": "Galaxy A Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 13000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 14800
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a15",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy A15 5G",
+      "series": "Galaxy A Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 9500
+        },
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 10800
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 12000
+        }
+      ]
+    },
+    {
+      "id": "galaxy-m55",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy M55 5G",
+      "series": "Galaxy M Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 14500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 16500
+        }
+      ]
+    },
+    {
+      "id": "galaxy-m34",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy M34 5G",
+      "series": "Galaxy M Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 9200
+        },
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 10500
+        }
+      ]
+    },
+    {
+      "id": "galaxy-f54",
+      "brandId": "samsung",
+      "name": "Samsung Galaxy F54 5G",
+      "series": "Galaxy F Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13500
+        }
+      ]
+    },
+    {
+      "id": "oneplus-12",
+      "brandId": "oneplus",
+      "name": "OnePlus 12 5G",
+      "series": "Flagship",
+      "popular": true,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 41000
+        },
+        {
+          "label": "16 GB / 512 GB",
+          "basePrice": 46000
+        }
+      ]
+    },
+    {
+      "id": "oneplus-12r",
+      "brandId": "oneplus",
+      "name": "OnePlus 12R 5G",
+      "series": "R Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 25000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 27500
+        },
+        {
+          "label": "16 GB / 256 GB",
+          "basePrice": 30000
+        }
+      ]
+    },
+    {
+      "id": "oneplus-11",
+      "brandId": "oneplus",
+      "name": "OnePlus 11 5G",
+      "series": "Flagship",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 27000
+        },
+        {
+          "label": "16 GB / 256 GB",
+          "basePrice": 31000
+        }
+      ]
+    },
+    {
+      "id": "oneplus-11r",
+      "brandId": "oneplus",
+      "name": "OnePlus 11R 5G",
+      "series": "R Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 19500
+        },
+        {
+          "label": "16 GB / 256 GB",
+          "basePrice": 23000
+        }
+      ]
+    },
+    {
+      "id": "oneplus-10-pro",
+      "brandId": "oneplus",
+      "name": "OnePlus 10 Pro",
+      "series": "Flagship",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 22000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 25000
+        }
+      ]
+    },
+    {
+      "id": "oneplus-10r",
+      "brandId": "oneplus",
+      "name": "OnePlus 10R 5G",
+      "series": "R Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 15000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 17500
+        }
+      ]
+    },
+    {
+      "id": "oneplus-nord-4",
+      "brandId": "oneplus",
+      "name": "OnePlus Nord 4 5G",
+      "series": "Nord Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 18500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 20500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 22500
+        }
+      ]
+    },
+    {
+      "id": "oneplus-nord-ce4",
+      "brandId": "oneplus",
+      "name": "OnePlus Nord CE 4 5G",
+      "series": "Nord Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 15000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 16800
+        }
+      ]
+    },
+    {
+      "id": "oneplus-nord-ce4-lite",
+      "brandId": "oneplus",
+      "name": "OnePlus Nord CE 4 Lite",
+      "series": "Nord Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 11500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13000
+        }
+      ]
+    },
+    {
+      "id": "oneplus-nord-3",
+      "brandId": "oneplus",
+      "name": "OnePlus Nord 3 5G",
+      "series": "Nord Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 15000
+        },
+        {
+          "label": "16 GB / 256 GB",
+          "basePrice": 18000
+        }
+      ]
+    },
+    {
+      "id": "oneplus-nord-ce3",
+      "brandId": "oneplus",
+      "name": "OnePlus Nord CE 3 5G",
+      "series": "Nord Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 12500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 14500
+        }
+      ]
+    },
+    {
+      "id": "oneplus-open",
+      "brandId": "oneplus",
+      "name": "OnePlus Open",
+      "series": "Foldable",
+      "popular": false,
+      "variants": [
+        {
+          "label": "16 GB / 512 GB",
+          "basePrice": 68000
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-14-ultra",
+      "brandId": "xiaomi",
+      "name": "Xiaomi 14 Ultra",
+      "series": "Xiaomi Flagship",
+      "popular": false,
+      "variants": [
+        {
+          "label": "16 GB / 512 GB",
+          "basePrice": 58000
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-14",
+      "brandId": "xiaomi",
+      "name": "Xiaomi 14 5G",
+      "series": "Xiaomi Flagship",
+      "popular": true,
+      "variants": [
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 39000
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-14-civi",
+      "brandId": "xiaomi",
+      "name": "Xiaomi 14 CIVI",
+      "series": "Xiaomi CIVI",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 25000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 28500
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-13-pro",
+      "brandId": "xiaomi",
+      "name": "Xiaomi 13 Pro",
+      "series": "Xiaomi Flagship",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 33000
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-13-pro-plus",
+      "brandId": "xiaomi",
+      "name": "Redmi Note 13 Pro+ 5G",
+      "series": "Redmi Note",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 18500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 20500
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 22500
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-13-pro",
+      "brandId": "xiaomi",
+      "name": "Redmi Note 13 Pro 5G",
+      "series": "Redmi Note",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 15000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 16500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 18000
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-13",
+      "brandId": "xiaomi",
+      "name": "Redmi Note 13 5G",
+      "series": "Redmi Note",
+      "popular": false,
+      "variants": [
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 10200
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 12000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 13200
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-12-pro-plus",
+      "brandId": "xiaomi",
+      "name": "Redmi Note 12 Pro+ 5G",
+      "series": "Redmi Note",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 14500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 16000
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-12-pro",
+      "brandId": "xiaomi",
+      "name": "Redmi Note 12 Pro 5G",
+      "series": "Redmi Note",
+      "popular": false,
+      "variants": [
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 11500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13200
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-12",
+      "brandId": "xiaomi",
+      "name": "Redmi Note 12 5G",
+      "series": "Redmi Note",
+      "popular": false,
+      "variants": [
+        {
+          "label": "4 GB / 128 GB",
+          "basePrice": 8000
+        },
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 9200
+        }
+      ]
+    },
+    {
+      "id": "redmi-13-5g",
+      "brandId": "xiaomi",
+      "name": "Redmi 13 5G",
+      "series": "Redmi Number",
+      "popular": false,
+      "variants": [
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 8500
+        },
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 9500
+        }
+      ]
+    },
+    {
+      "id": "redmi-12-5g",
+      "brandId": "xiaomi",
+      "name": "Redmi 12 5G",
+      "series": "Redmi Number",
+      "popular": false,
+      "variants": [
+        {
+          "label": "4 GB / 128 GB",
+          "basePrice": 6800
+        },
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 7600
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 8800
+        }
+      ]
+    },
+    {
+      "id": "vivo-x100-pro",
+      "brandId": "vivo",
+      "name": "Vivo X100 Pro 5G",
+      "series": "X Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "16 GB / 512 GB",
+          "basePrice": 51000
+        }
+      ]
+    },
+    {
+      "id": "vivo-x100",
+      "brandId": "vivo",
+      "name": "Vivo X100 5G",
+      "series": "X Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 37000
+        },
+        {
+          "label": "16 GB / 512 GB",
+          "basePrice": 42000
+        }
+      ]
+    },
+    {
+      "id": "vivo-v40-pro",
+      "brandId": "vivo",
+      "name": "Vivo V40 Pro 5G",
+      "series": "V Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 31000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 35000
+        }
+      ]
+    },
+    {
+      "id": "vivo-v40",
+      "brandId": "vivo",
+      "name": "Vivo V40 5G",
+      "series": "V Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 22500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 24500
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 27500
+        }
+      ]
+    },
+    {
+      "id": "vivo-v30-pro",
+      "brandId": "vivo",
+      "name": "Vivo V30 Pro 5G",
+      "series": "V Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 25000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 28000
+        }
+      ]
+    },
+    {
+      "id": "vivo-v30",
+      "brandId": "vivo",
+      "name": "Vivo V30 5G",
+      "series": "V Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 19500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 21500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 23000
+        }
+      ]
+    },
+    {
+      "id": "vivo-v29-pro",
+      "brandId": "vivo",
+      "name": "Vivo V29 Pro 5G",
+      "series": "V Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 20500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 22500
+        }
+      ]
+    },
+    {
+      "id": "vivo-t3-ultra",
+      "brandId": "vivo",
+      "name": "Vivo T3 Ultra 5G",
+      "series": "T Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 19500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 22500
+        }
+      ]
+    },
+    {
+      "id": "vivo-t3",
+      "brandId": "vivo",
+      "name": "Vivo T3 5G",
+      "series": "T Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 11800
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13200
+        }
+      ]
+    },
+    {
+      "id": "vivo-y200",
+      "brandId": "vivo",
+      "name": "Vivo Y200 5G",
+      "series": "Y Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 11200
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 12500
+        }
+      ]
+    },
+    {
+      "id": "iqoo-12",
+      "brandId": "iqoo",
+      "name": "iQOO 12 5G",
+      "series": "Flagship",
+      "popular": true,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 35000
+        },
+        {
+          "label": "16 GB / 512 GB",
+          "basePrice": 39500
+        }
+      ]
+    },
+    {
+      "id": "iqoo-neo-9-pro",
+      "brandId": "iqoo",
+      "name": "iQOO Neo 9 Pro 5G",
+      "series": "Neo Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 22500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 24500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 26500
+        }
+      ]
+    },
+    {
+      "id": "iqoo-neo-7-pro",
+      "brandId": "iqoo",
+      "name": "iQOO Neo 7 Pro",
+      "series": "Neo Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 18000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 20500
+        }
+      ]
+    },
+    {
+      "id": "iqoo-z9s-pro",
+      "brandId": "iqoo",
+      "name": "iQOO Z9s Pro 5G",
+      "series": "Z Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 15500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 18000
+        }
+      ]
+    },
+    {
+      "id": "iqoo-z9",
+      "brandId": "iqoo",
+      "name": "iQOO Z9 5G",
+      "series": "Z Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 11800
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13200
+        }
+      ]
+    },
+    {
+      "id": "iqoo-z7-pro",
+      "brandId": "iqoo",
+      "name": "iQOO Z7 Pro 5G",
+      "series": "Z Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 13000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 14500
+        }
+      ]
+    },
+    {
+      "id": "oppo-reno-12-pro",
+      "brandId": "oppo",
+      "name": "OPPO Reno 12 Pro 5G",
+      "series": "Reno Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 23500
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 26500
+        }
+      ]
+    },
+    {
+      "id": "oppo-reno-12",
+      "brandId": "oppo",
+      "name": "OPPO Reno 12 5G",
+      "series": "Reno Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 19500
+        }
+      ]
+    },
+    {
+      "id": "oppo-reno-11-pro",
+      "brandId": "oppo",
+      "name": "OPPO Reno 11 Pro 5G",
+      "series": "Reno Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 22000
+        }
+      ]
+    },
+    {
+      "id": "oppo-reno-11",
+      "brandId": "oppo",
+      "name": "OPPO Reno 11 5G",
+      "series": "Reno Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 16500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 18000
+        }
+      ]
+    },
+    {
+      "id": "oppo-f27-pro-plus",
+      "brandId": "oppo",
+      "name": "OPPO F27 Pro+ 5G",
+      "series": "F Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 16500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 18200
+        }
+      ]
+    },
+    {
+      "id": "oppo-f25-pro",
+      "brandId": "oppo",
+      "name": "OPPO F25 Pro 5G",
+      "series": "F Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 13500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 15000
+        }
+      ]
+    },
+    {
+      "id": "oppo-find-n3-flip",
+      "brandId": "oppo",
+      "name": "OPPO Find N3 Flip",
+      "series": "Find Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 42000
+        }
+      ]
+    },
+    {
+      "id": "oppo-a79",
+      "brandId": "oppo",
+      "name": "OPPO A79 5G",
+      "series": "A Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 10500
+        }
+      ]
+    },
+    {
+      "id": "realme-gt-6",
+      "brandId": "realme",
+      "name": "Realme GT 6 5G",
+      "series": "GT Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 24000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 26500
+        },
+        {
+          "label": "16 GB / 512 GB",
+          "basePrice": 29500
+        }
+      ]
+    },
+    {
+      "id": "realme-gt-6t",
+      "brandId": "realme",
+      "name": "Realme GT 6T 5G",
+      "series": "GT Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 18500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 20500
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 23500
+        }
+      ]
+    },
+    {
+      "id": "realme-13-pro-plus",
+      "brandId": "realme",
+      "name": "Realme 13 Pro+ 5G",
+      "series": "Number Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 21000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 23000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 25000
+        }
+      ]
+    },
+    {
+      "id": "realme-12-pro-plus",
+      "brandId": "realme",
+      "name": "Realme 12 Pro+ 5G",
+      "series": "Number Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 17500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 19000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 20500
+        }
+      ]
+    },
+    {
+      "id": "realme-12-pro",
+      "brandId": "realme",
+      "name": "Realme 12 Pro 5G",
+      "series": "Number Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 14500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 16000
+        }
+      ]
+    },
+    {
+      "id": "realme-11-pro-plus",
+      "brandId": "realme",
+      "name": "Realme 11 Pro+ 5G",
+      "series": "Number Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 15500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 17000
+        }
+      ]
+    },
+    {
+      "id": "realme-narzo-70-pro",
+      "brandId": "realme",
+      "name": "Realme Narzo 70 Pro 5G",
+      "series": "Narzo Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 11800
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13200
+        }
+      ]
+    },
+    {
+      "id": "realme-p1-pro",
+      "brandId": "realme",
+      "name": "Realme P1 Pro 5G",
+      "series": "P Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 12000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13500
+        }
+      ]
+    },
+    {
+      "id": "poco-f6",
+      "brandId": "poco",
+      "name": "POCO F6 5G",
+      "series": "F Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 18500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 20500
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 22500
+        }
+      ]
+    },
+    {
+      "id": "poco-f5",
+      "brandId": "poco",
+      "name": "POCO F5 5G",
+      "series": "F Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 15500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 17500
+        }
+      ]
+    },
+    {
+      "id": "poco-x6-pro",
+      "brandId": "poco",
+      "name": "POCO X6 Pro 5G",
+      "series": "X Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 16500
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 19000
+        }
+      ]
+    },
+    {
+      "id": "poco-x6",
+      "brandId": "poco",
+      "name": "POCO X6 5G",
+      "series": "X Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 15000
+        }
+      ]
+    },
+    {
+      "id": "poco-x5-pro",
+      "brandId": "poco",
+      "name": "POCO X5 Pro 5G",
+      "series": "X Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 11000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 12800
+        }
+      ]
+    },
+    {
+      "id": "poco-m6-pro",
+      "brandId": "poco",
+      "name": "POCO M6 Pro 5G",
+      "series": "M Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "4 GB / 128 GB",
+          "basePrice": 6500
+        },
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 7500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 8800
+        }
+      ]
+    },
+    {
+      "id": "pixel-9-pro-xl",
+      "brandId": "google",
+      "name": "Google Pixel 9 Pro XL",
+      "series": "Pixel 9",
+      "popular": false,
+      "variants": [
+        {
+          "label": "16 GB / 256 GB",
+          "basePrice": 76000
+        },
+        {
+          "label": "16 GB / 512 GB",
+          "basePrice": 84000
+        }
+      ]
+    },
+    {
+      "id": "pixel-9-pro",
+      "brandId": "google",
+      "name": "Google Pixel 9 Pro",
+      "series": "Pixel 9",
+      "popular": false,
+      "variants": [
+        {
+          "label": "16 GB / 256 GB",
+          "basePrice": 68000
+        }
+      ]
+    },
+    {
+      "id": "pixel-9",
+      "brandId": "google",
+      "name": "Google Pixel 9",
+      "series": "Pixel 9",
+      "popular": true,
+      "variants": [
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 51000
+        }
+      ]
+    },
+    {
+      "id": "pixel-8-pro",
+      "brandId": "google",
+      "name": "Google Pixel 8 Pro",
+      "series": "Pixel 8",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 128 GB",
+          "basePrice": 47000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 52000
+        }
+      ]
+    },
+    {
+      "id": "pixel-8",
+      "brandId": "google",
+      "name": "Google Pixel 8",
+      "series": "Pixel 8",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 33000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 37000
+        }
+      ]
+    },
+    {
+      "id": "pixel-8a",
+      "brandId": "google",
+      "name": "Google Pixel 8a",
+      "series": "Pixel a-Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 27000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 30000
+        }
+      ]
+    },
+    {
+      "id": "pixel-7-pro",
+      "brandId": "google",
+      "name": "Google Pixel 7 Pro",
+      "series": "Pixel 7",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 128 GB",
+          "basePrice": 30000
+        }
+      ]
+    },
+    {
+      "id": "pixel-7",
+      "brandId": "google",
+      "name": "Google Pixel 7",
+      "series": "Pixel 7",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 22000
+        }
+      ]
+    },
+    {
+      "id": "pixel-7a",
+      "brandId": "google",
+      "name": "Google Pixel 7a",
+      "series": "Pixel a-Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 18000
+        }
+      ]
+    },
+    {
+      "id": "moto-edge-50-ultra",
+      "brandId": "motorola",
+      "name": "Motorola Edge 50 Ultra",
+      "series": "Edge Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 34000
+        }
+      ]
+    },
+    {
+      "id": "moto-edge-50-pro",
+      "brandId": "motorola",
+      "name": "Motorola Edge 50 Pro",
+      "series": "Edge Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 19500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 22000
+        }
+      ]
+    },
+    {
+      "id": "moto-edge-50-fusion",
+      "brandId": "motorola",
+      "name": "Motorola Edge 50 Fusion",
+      "series": "Edge Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 14500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 16800
+        }
+      ]
+    },
+    {
+      "id": "moto-edge-40-neo",
+      "brandId": "motorola",
+      "name": "Motorola Edge 40 Neo",
+      "series": "Edge Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 12500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 14200
+        }
+      ]
+    },
+    {
+      "id": "moto-razr-50-ultra",
+      "brandId": "motorola",
+      "name": "Motorola Razr 50 Ultra",
+      "series": "Razr",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 54000
+        }
+      ]
+    },
+    {
+      "id": "moto-g85",
+      "brandId": "motorola",
+      "name": "Motorola G85 5G",
+      "series": "Moto G",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 11200
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 13000
+        }
+      ]
+    },
+    {
+      "id": "moto-g64",
+      "brandId": "motorola",
+      "name": "Motorola G64 5G",
+      "series": "Moto G",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 9200
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 10800
+        }
+      ]
+    },
+    {
+      "id": "nothing-phone-2",
+      "brandId": "nothing",
+      "name": "Nothing Phone (2)",
+      "series": "Flagship",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 21000
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 24000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 27000
+        }
+      ]
+    },
+    {
+      "id": "nothing-phone-2a-plus",
+      "brandId": "nothing",
+      "name": "Nothing Phone (2a) Plus",
+      "series": "2a Series",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 17500
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 19500
+        }
+      ]
+    },
+    {
+      "id": "nothing-phone-2a",
+      "brandId": "nothing",
+      "name": "Nothing Phone (2a)",
+      "series": "2a Series",
+      "popular": true,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 14500
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 16200
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 17800
+        }
+      ]
+    },
+    {
+      "id": "nothing-phone-1",
+      "brandId": "nothing",
+      "name": "Nothing Phone (1)",
+      "series": "Classic",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 13000
+        },
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 14800
+        }
+      ]
+    },
+    {
+      "id": "cmf-phone-1",
+      "brandId": "nothing",
+      "name": "CMF Phone 1 by Nothing",
+      "series": "CMF",
+      "popular": false,
+      "variants": [
+        {
+          "label": "6 GB / 128 GB",
+          "basePrice": 10200
+        },
+        {
+          "label": "8 GB / 128 GB",
+          "basePrice": 11500
+        }
+      ]
+    },
+    {
+      "id": "honor-200-pro",
+      "brandId": "honor",
+      "name": "Honor 200 Pro 5G",
+      "series": "Honor",
+      "popular": false,
+      "variants": [
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 31000
+        }
+      ]
+    },
+    {
+      "id": "honor-200",
+      "brandId": "honor",
+      "name": "Honor 200 5G",
+      "series": "Honor",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 19000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 22000
+        }
+      ]
+    },
+    {
+      "id": "tecno-camon-30",
+      "brandId": "honor",
+      "name": "Tecno Camon 30 5G",
+      "series": "Tecno",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 13000
+        },
+        {
+          "label": "12 GB / 512 GB",
+          "basePrice": 15500
+        }
+      ]
+    },
+    {
+      "id": "infinix-gt-20-pro",
+      "brandId": "honor",
+      "name": "Infinix GT 20 Pro 5G",
+      "series": "Infinix",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 14800
+        },
+        {
+          "label": "12 GB / 256 GB",
+          "basePrice": 16500
+        }
+      ]
+    },
+    {
+      "id": "infinix-note-40-pro",
+      "brandId": "honor",
+      "name": "Infinix Note 40 Pro 5G",
+      "series": "Infinix",
+      "popular": false,
+      "variants": [
+        {
+          "label": "8 GB / 256 GB",
+          "basePrice": 12800
+        }
+      ]
+    }
+  ],
+  "localities": [
+    {
+      "id": "vazirabad",
+      "name": "Vazirabad",
+      "pincode": "431601",
+      "pickupEta": "90 mins Express",
+      "active": true
+    },
+    {
+      "id": "shivaji-nagar",
+      "name": "Shivaji Nagar",
+      "pincode": "431602",
+      "pickupEta": "90 mins Express",
+      "active": true
+    },
+    {
+      "id": "cidco",
+      "name": "CIDCO New Nanded",
+      "pincode": "431603",
+      "pickupEta": "2 Hours Express",
+      "active": true
+    },
+    {
+      "id": "taroda-naka",
+      "name": "Taroda Naka & Taroda Bk",
+      "pincode": "431605",
+      "pickupEta": "2 Hours Express",
+      "active": true
+    },
+    {
+      "id": "vip-road",
+      "name": "VIP Road & Doctor Lane",
+      "pincode": "431601",
+      "pickupEta": "90 mins Express",
+      "active": true
+    },
+    {
+      "id": "workshop-corner",
+      "name": "Workshop Corner & Bhagya Nagar",
+      "pincode": "431605",
+      "pickupEta": "2 Hours Express",
+      "active": true
+    },
+    {
+      "id": "hingoli-naka",
+      "name": "Hingoli Naka & Maltekdi",
+      "pincode": "431602",
+      "pickupEta": "2 Hours Express",
+      "active": true
+    },
+    {
+      "id": "degloor-naka",
+      "name": "Degloor Naka & Itwara",
+      "pincode": "431604",
+      "pickupEta": "2–3 Hours",
+      "active": true
+    },
+    {
+      "id": "kautha",
+      "name": "Kautha & Waghala",
+      "pincode": "431603",
+      "pickupEta": "2–3 Hours",
+      "active": true
+    },
+    {
+      "id": "peer-burhan",
+      "name": "Peer Burhan Nagar & Kalamandir",
+      "pincode": "431605",
+      "pickupEta": "2 Hours Express",
+      "active": true
+    },
+    {
+      "id": "airport-road",
+      "name": "Airport Road & MIDC",
+      "pincode": "431606",
+      "pickupEta": "2–3 Hours",
+      "active": true
+    },
+    {
+      "id": "vishnupuri",
+      "name": "Vishnupuri & SRTMUN Campus",
+      "pincode": "431606",
+      "pickupEta": "Same Day Pickup",
+      "active": true
+    },
+    {
+      "id": "sachkhand-sahib",
+      "name": "Takhat Sachkhand & Guruwar Peth",
+      "pincode": "431601",
+      "pickupEta": "90 mins Express",
+      "active": true
+    },
+    {
+      "id": "mondha",
+      "name": "Old Mondha & New Mondha",
+      "pincode": "431601",
+      "pickupEta": "90 mins Express",
+      "active": true
+    },
+    {
+      "id": "gokul-nagar",
+      "name": "Gokul Nagar & Shastri Nagar",
+      "pincode": "431602",
+      "pickupEta": "2 Hours Express",
+      "active": true
+    }
+  ],
+  "promoCodes": [
+    {
+      "code": "NANDED500",
+      "title": "Nanded Express Bonus",
+      "description": "Extra ₹500 on phones valued ₹15,000 or more",
+      "bonusAmount": 500,
+      "minValue": 15000,
+      "active": true
+    },
+    {
+      "code": "WELCOME200",
+      "title": "First-Time Seller Bonus",
+      "description": "Extra ₹200 instant bonus on any working smartphone",
+      "bonusAmount": 200,
+      "minValue": 4000,
+      "active": true
+    },
+    {
+      "code": "FLAGSHIP1000",
+      "title": "Flagship Upgrade Bonus",
+      "description": "Extra ₹1,000 on flagship phones valued ₹40,000+",
+      "bonusAmount": 1000,
+      "minValue": 40000,
+      "active": true
+    }
+  ],
+  "users": [
+    {
+      "id": "ADMIN-NPB-01",
+      "role": "admin",
+      "name": "Umar (Nanded Admin)",
+      "phone": "9999900000",
+      "email": "admin@nandedphonebuyer.in",
+      "passwordHash": "2ac6a43c4ba0161eb44c53b37cf3c513da7a778c8a91f1d7c281f34470c60398",
+      "locality": "Vazirabad",
+      "pincode": "431601",
+      "createdAt": "2026-11-23T21:23:47.957Z"
+    },
+    {
+      "id": "CUST-ND-1001",
+      "role": "customer",
+      "name": "Rahul Deshmukh",
+      "phone": "9823012345",
+      "email": "rahul.deshmukh@example.com",
+      "passwordHash": "12f63ec68117ad4dfbd65cf356fb0d036ec23c0958bf7b6cf6b929135bceb92b",
+      "locality": "Vazirabad",
+      "pincode": "431601",
+      "createdAt": "2026-11-28T21:23:47.957Z"
+    },
+    {
+      "id": "CUST-ND-1002",
+      "role": "customer",
+      "name": "Sneha Kulkarni",
+      "phone": "9422178901",
+      "email": "sneha.k@example.com",
+      "passwordHash": "12f63ec68117ad4dfbd65cf356fb0d036ec23c0958bf7b6cf6b929135bceb92b",
+      "locality": "CIDCO New Nanded",
+      "pincode": "431603",
+      "createdAt": "2026-11-30T21:23:47.957Z"
+    }
+  ],
+  "savedQuotes": [
+    {
+      "id": "QTE-200",
+      "customerId": "CUST-ND-1001",
+      "brandId": "samsung",
+      "brandName": "Samsung",
+      "modelId": "galaxy-s23",
+      "modelName": "Samsung Galaxy S23 5G",
+      "variantLabel": "8 GB / 256 GB",
+      "quotedPrice": 31800,
+      "condition": {
+        "turnsOn": true,
+        "callsWork": true,
+        "touchWorks": true,
+        "isOriginal": true,
+        "screenCondition": "flawless",
+        "bodyCondition": "minor_wear",
+        "issues": [],
+        "warranty": "out_of_warranty",
+        "hasBox": true,
+        "hasCharger": true,
+        "hasBill": true
+      },
+      "expiresAt": "2026-12-10T21:23:47.957Z",
+      "createdAt": "2026-12-03T09:23:47.957Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "NPB-2026-1001",
+      "customerId": "CUST-ND-1001",
+      "customerName": "Rahul Deshmukh",
+      "customerPhone": "9823012345",
+      "alternatePhone": "",
+      "brandId": "apple",
+      "brandName": "Apple",
+      "modelId": "iphone-14",
+      "modelName": "Apple iPhone 14",
+      "variantLabel": "128 GB",
+      "condition": {
+        "turnsOn": true,
+        "callsWork": true,
+        "touchWorks": true,
+        "isOriginal": true,
+        "screenCondition": "flawless",
+        "bodyCondition": "flawless",
+        "issues": [],
+        "warranty": "out_of_warranty",
+        "hasBox": true,
+        "hasCharger": true,
+        "hasBill": true
+      },
+      "quotedPrice": 32500,
+      "finalPrice": 32500,
+      "breakdown": [
+        {
+          "label": "Apple iPhone 14 (128 GB) Base",
+          "amount": 32000,
+          "type": "base"
+        },
+        {
+          "label": "Out of Warranty (> 11 Months)",
+          "amount": -1600,
+          "type": "deduction"
+        },
+        {
+          "label": "Original IMEI-matching Box",
+          "amount": 650,
+          "type": "bonus"
+        },
+        {
+          "label": "Original Adapter & Cable",
+          "amount": 650,
+          "type": "bonus"
+        },
+        {
+          "label": "Valid GST Purchase Invoice",
+          "amount": 800,
+          "type": "bonus"
+        }
+      ],
+      "promoApplied": null,
+      "pickup": {
+        "localityId": "vazirabad",
+        "localityName": "Vazirabad",
+        "pincode": "431601",
+        "addressLine": "Flat 204, Sai Krupa Residency, Near Science College Road",
+        "landmark": "Opp. Bank of Maharashtra",
+        "date": "2026-12-03",
+        "slot": "01:00 PM – 04:00 PM"
+      },
+      "payment": {
+        "mode": "UPI",
+        "upiId": "rahul.deshmukh@okicici",
+        "status": "Pending",
+        "utrRef": ""
+      },
+      "imei": "358920114488210",
+      "status": "Agent Assigned",
+      "assignedAgent": {
+        "name": "Amol Jadhav",
+        "phone": "9765411223"
+      },
+      "adminNotes": "Pickup confirmed with customer for afternoon slot.",
+      "timeline": [
+        {
+          "status": "Order Placed",
+          "note": "Sell request created by Rahul Deshmukh",
+          "timestamp": "2026-12-03T16:23:47.957Z",
+          "actor": "Customer"
+        },
+        {
+          "status": "Pickup Scheduled",
+          "note": "Vazirabad (431601) express pickup confirmed",
+          "timestamp": "2026-12-03T16:53:47.957Z",
+          "actor": "System"
+        },
+        {
+          "status": "Agent Assigned",
+          "note": "Pickup technician Amol Jadhav assigned",
+          "timestamp": "2026-12-03T19:23:47.957Z",
+          "actor": "Admin"
+        }
+      ],
+      "createdAt": "2026-12-03T16:23:47.957Z",
+      "updatedAt": "2026-12-03T19:23:47.957Z"
+    },
+    {
+      "id": "NPB-2026-1002",
+      "customerId": "CUST-ND-1001",
+      "customerName": "Rahul Deshmukh",
+      "customerPhone": "9823012345",
+      "alternatePhone": "",
+      "brandId": "oneplus",
+      "brandName": "OnePlus",
+      "modelId": "oneplus-11r",
+      "modelName": "OnePlus 11R 5G",
+      "variantLabel": "8 GB / 128 GB",
+      "condition": {
+        "turnsOn": true,
+        "callsWork": true,
+        "touchWorks": true,
+        "isOriginal": true,
+        "screenCondition": "minor_scratches",
+        "bodyCondition": "minor_wear",
+        "issues": [],
+        "warranty": "out_of_warranty",
+        "hasBox": true,
+        "hasCharger": false,
+        "hasBill": true
+      },
+      "quotedPrice": 17300,
+      "finalPrice": 17300,
+      "breakdown": [
+        {
+          "label": "OnePlus 11R 5G (8 GB / 128 GB) Base",
+          "amount": 19500,
+          "type": "base"
+        }
+      ],
+      "promoApplied": {
+        "code": "WELCOME200",
+        "bonusAmount": 200,
+        "title": "First-Time Seller Bonus"
+      },
+      "pickup": {
+        "localityId": "vip-road",
+        "localityName": "VIP Road & Doctor Lane",
+        "pincode": "431601",
+        "addressLine": "Shop 12, Yashwant Complex, VIP Road",
+        "landmark": "Near Guru Govind Singh Ji Stadium",
+        "date": "2026-11-30",
+        "slot": "10:00 AM – 01:00 PM"
+      },
+      "payment": {
+        "mode": "UPI",
+        "upiId": "rahul.deshmukh@okicici",
+        "status": "Paid",
+        "utrRef": "UPI419088234512"
+      },
+      "imei": "864219051234890",
+      "status": "Completed",
+      "assignedAgent": {
+        "name": "Rohan Shinde",
+        "phone": "9890233445"
+      },
+      "adminNotes": "Device verified clean, instant UPI paid on spot.",
+      "timeline": [
+        {
+          "status": "Order Placed",
+          "note": "Sell request created",
+          "timestamp": "2026-11-30T13:23:47.957Z",
+          "actor": "Customer"
+        },
+        {
+          "status": "Agent Assigned",
+          "note": "Rohan Shinde assigned",
+          "timestamp": "2026-11-30T17:23:47.957Z",
+          "actor": "Admin"
+        },
+        {
+          "status": "Device Inspected",
+          "note": "18-point QC passed on doorstep",
+          "timestamp": "2026-11-30T21:23:47.957Z",
+          "actor": "Agent"
+        },
+        {
+          "status": "Payment Sent",
+          "note": "₹17,300 sent via UPI (UTR: UPI419088234512)",
+          "timestamp": "2026-11-30T21:29:47.957Z",
+          "actor": "Admin"
+        },
+        {
+          "status": "Completed",
+          "note": "Order completed & receipt issued",
+          "timestamp": "2026-11-30T21:35:47.957Z",
+          "actor": "Admin"
+        }
+      ],
+      "createdAt": "2026-11-30T13:23:47.957Z",
+      "updatedAt": "2026-11-30T21:35:47.957Z"
+    },
+    {
+      "id": "NPB-2026-1003",
+      "customerId": "CUST-ND-1002",
+      "customerName": "Sneha Kulkarni",
+      "customerPhone": "9422178901",
+      "alternatePhone": "9422178900",
+      "brandId": "apple",
+      "brandName": "Apple",
+      "modelId": "iphone-15",
+      "modelName": "Apple iPhone 15",
+      "variantLabel": "128 GB",
+      "condition": {
+        "turnsOn": true,
+        "callsWork": true,
+        "touchWorks": true,
+        "isOriginal": true,
+        "screenCondition": "flawless",
+        "bodyCondition": "flawless",
+        "issues": [],
+        "warranty": "3_to_6m",
+        "hasBox": true,
+        "hasCharger": true,
+        "hasBill": true
+      },
+      "quotedPrice": 48600,
+      "finalPrice": 48600,
+      "breakdown": [
+        {
+          "label": "Apple iPhone 15 (128 GB) Base",
+          "amount": 43000,
+          "type": "base"
+        },
+        {
+          "label": "3–6 Months Old (Brand Warranty)",
+          "amount": 2150,
+          "type": "bonus"
+        },
+        {
+          "label": "Original IMEI-matching Box",
+          "amount": 850,
+          "type": "bonus"
+        },
+        {
+          "label": "Original Adapter & Cable",
+          "amount": 850,
+          "type": "bonus"
+        },
+        {
+          "label": "Valid GST Purchase Invoice",
+          "amount": 1100,
+          "type": "bonus"
+        },
+        {
+          "label": "Promo (NANDED500)",
+          "amount": 500,
+          "type": "bonus"
+        }
+      ],
+      "promoApplied": {
+        "code": "NANDED500",
+        "bonusAmount": 500,
+        "title": "Nanded Express Bonus"
+      },
+      "pickup": {
+        "localityId": "cidco",
+        "localityName": "CIDCO New Nanded",
+        "pincode": "431603",
+        "addressLine": "Plot 45, Sector N-6, CIDCO",
+        "landmark": "Near Yashwant College Gate",
+        "date": "2026-12-03",
+        "slot": "04:00 PM – 07:00 PM"
+      },
+      "payment": {
+        "mode": "IMPS",
+        "upiId": "",
+        "status": "Pending",
+        "utrRef": ""
+      },
+      "imei": "354128901122334",
+      "status": "Order Placed",
+      "assignedAgent": null,
+      "adminNotes": "",
+      "timeline": [
+        {
+          "status": "Order Placed",
+          "note": "Sell request created by Sneha Kulkarni",
+          "timestamp": "2026-12-03T20:23:47.957Z",
+          "actor": "Customer"
+        }
+      ],
+      "createdAt": "2026-12-03T20:23:47.957Z",
+      "updatedAt": "2026-12-03T20:23:47.957Z"
+    }
+  ]
+}
